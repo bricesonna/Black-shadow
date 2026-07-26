@@ -1,0 +1,37 @@
+# Game Configuration
+
+# Screen settings
+SCREEN_WIDTH = 1280
+SCREEN_HEIGHT = 720
+SCREEN_FPS = 60
+GAME_TITLE = "Black Shadow - MMORPG"
+
+# Colors
+COLOR_BLACK = (0, 0, 0)
+COLOR_WHITE = (255, 255, 255)
+COLOR_GOLD = (212, 175, 55)
+COLOR_RED = (255, 0, 0)
+COLOR_GREEN = (0, 255, 0)
+COLOR_BLUE = (0, 0, 255)
+COLOR_DARK_BG = (10, 14, 39)
+COLOR_GRID = (50, 50, 50)
+
+# Game world settings
+WORLD_WIDTH = 2000
+WORLD_HEIGHT = 2000
+TILE_SIZE = 32
+
+# Player settings
+PLAYER_SPEED = 200
+PLAYER_HEALTH = 100
+PLAYER_MANA = 50
+
+# Network settings
+NETWORK_HOST = 'localhost'
+NETWORK_PORT = 8888
+UPDATE_RATE = 10
+
+# UI settings
+HUD_FONT_SIZE = 24
+UI_PADDING = 10
+UI_COLOR = COLOR_GOLD
